@@ -7,8 +7,9 @@ TELEGRAM_TOKEN = os.environ.get("TELEGRAM_TOKEN")
 TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID")
 
 HOLDINGS = {
-    # "GOOGL": 195.50,
-    # "FN": 420.00,
+    "FN": 415.39,
+    "GOOGL": 339.18,
+    "GRAB": 3.46,
 }
 
 WATCHLIST = [
