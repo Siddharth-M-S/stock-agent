@@ -6,7 +6,7 @@ from datetime import datetime, timedelta
 TELEGRAM_TOKEN = os.environ.get("TELEGRAM_TOKEN")
 TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID")
 
-# ---------- YOUR HOLDINGS ----------
+# ---------- YOUR HOLDINGS -----------
 # "short" = 1 month swing trade (strict stop loss, will SELL on -8%)
 # "long"  = 2+ year investment (HOLD through normal drops, only sell on real bad news)
 HOLDINGS = {
